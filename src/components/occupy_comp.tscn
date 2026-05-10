@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3 uid="uid://dstietc7ik21c"]
+
+[ext_resource type="Script" path="res://src/components/occupy_comp.gd" id="1_w2pgw"]
+
+[node name="OccupyComp" type="Area2D"]
+script = ExtResource("1_w2pgw")
+
+[node name="Marker2D" type="Marker2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+
+[connection signal="mouse_shape_entered" from="." to="." method="_on_mouse_shape_entered"]
+[connection signal="mouse_shape_exited" from="." to="." method="_on_mouse_shape_exited"]

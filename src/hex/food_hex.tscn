@@ -1,0 +1,29 @@
+[gd_scene load_steps=5 format=3 uid="uid://ddae08qscg7cx"]
+
+[ext_resource type="Script" path="res://src/hex/wood_hex.gd" id="1_2sknn"]
+[ext_resource type="Texture2D" uid="uid://boymg3nyivtwk" path="res://assests/Hex Tiles/Dirt_Pumpkins.png" id="2_rhryx"]
+[ext_resource type="PackedScene" uid="uid://dstietc7ik21c" path="res://src/components/occupy_comp.tscn" id="3_iverx"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_tf12m"]
+radius = 7.0
+
+[node name="FoodHex" type="Node2D" groups=["food_hex"]]
+y_sort_enabled = true
+script = ExtResource("1_2sknn")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(0, -22)
+scale = Vector2(2, 2)
+texture = ExtResource("2_rhryx")
+offset = Vector2(0, 7)
+
+[node name="OccupyComp" parent="." groups=["food_hex"] instance=ExtResource("3_iverx")]
+
+[node name="Marker2D" parent="OccupyComp" index="0"]
+position = Vector2(-13, 10)
+
+[node name="CollisionShape2D" parent="OccupyComp" index="1"]
+position = Vector2(-13, 10)
+shape = SubResource("CircleShape2D_tf12m")
+
+[editable path="OccupyComp"]

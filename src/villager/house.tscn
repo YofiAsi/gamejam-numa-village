@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://c1ttaia4fuckt"]
+
+[ext_resource type="Texture2D" uid="uid://b2n0m81sgv44u" path="res://assests/houses/house1_366 - Copy.png" id="1_c3vc4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_q6aja"]
+size = Vector2(53, 20)
+
+[node name="House" type="StaticBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_c3vc4")
+offset = Vector2(0, -30)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -10)
+shape = SubResource("RectangleShape2D_q6aja")

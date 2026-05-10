@@ -1,0 +1,267 @@
+[gd_scene load_steps=31 format=3 uid="uid://iendkraecfv6"]
+
+[ext_resource type="PackedScene" uid="uid://c7v0i2ndwgjid" path="res://src/main/background.tscn" id="1_g0fdm"]
+[ext_resource type="Script" path="res://src/main/root.gd" id="1_w7dcm"]
+[ext_resource type="Script" path="res://src/main/background.gd" id="2_aff32"]
+[ext_resource type="Curve" uid="uid://d0yq4wlnu7oex" path="res://src/resources/camera_ease.tres" id="3_c7qb6"]
+[ext_resource type="Texture2D" uid="uid://c8yw864vg8pm8" path="res://src/shaders/particleflare_small.svg" id="4_174o1"]
+[ext_resource type="Texture2D" uid="uid://bf5gp031yk5y7" path="res://assests/Original/Outline/MiniHunter.png" id="5_1ucmh"]
+[ext_resource type="Texture2D" uid="uid://ctw7e7k4naplt" path="res://assests/Original/Outline/MiniLumberjack.png" id="5_i4s2i"]
+[ext_resource type="Texture2D" uid="uid://cwxif1qsshuly" path="res://assests/02 - Golem/pngs/golem steel/golemSteel - idle1.png" id="6_ato2s"]
+[ext_resource type="Texture2D" uid="uid://cjms5nkc5j6en" path="res://assests/02 - Golem/pngs/golem steel/golemSteel - idle2.png" id="7_qxiga"]
+[ext_resource type="Texture2D" uid="uid://clrlvv7vjap2r" path="res://assests/02 - Golem/pngs/golem steel/golemSteel - idle3.png" id="8_v5jcm"]
+[ext_resource type="Texture2D" uid="uid://o3qtogaojurn" path="res://assests/02 - Golem/pngs/golem steel/golemSteel - idle4.png" id="9_nydgk"]
+[ext_resource type="Texture2D" uid="uid://c7qb5vjuk1ydn" path="res://assests/02 - Golem/pngs/golem steel/golemSteel - idle5.png" id="10_wy0h3"]
+[ext_resource type="Texture2D" uid="uid://b4yal8o72vtxq" path="res://assests/02 - Golem/pngs/golem steel/golemSteel - idle6.png" id="11_0cwax"]
+[ext_resource type="Texture2D" uid="uid://cxv35wvj4tjho" path="res://assests/02 - Golem/pngs/golem steel/golemSteel - idle7.png" id="12_twtub"]
+[ext_resource type="Texture2D" uid="uid://bq6d1ny2er5h6" path="res://assests/02 - Golem/pngs/golem steel/golemSteel - idle8.png" id="13_ymhni"]
+[ext_resource type="Texture2D" uid="uid://cv716qb3jfici" path="res://assests/02 - Golem/pngs/golem steel/golemSteel - idle9.png" id="14_2cuhm"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_2owj8"]
+font_size = 120
+outline_size = 60
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_noscj"]
+font_size = 40
+outline_size = 25
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="Curve" id="Curve_0rwlc"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.170022, 0.797388), 1.63185, 1.63185, 0, 0, Vector2(0.501119, 1), 0.0, 0.0, 0, 0, Vector2(0.854586, 0.830244), -1.04904, -1.04904, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 5
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rneht"]
+atlas = ExtResource("5_i4s2i")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6b1tc"]
+atlas = ExtResource("5_i4s2i")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_giax2"]
+atlas = ExtResource("5_i4s2i")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iub0w"]
+atlas = ExtResource("5_i4s2i")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_e53s3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rneht")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6b1tc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_giax2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iub0w")
+}],
+"loop": true,
+"name": &"default",
+"speed": 2.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h0wp6"]
+atlas = ExtResource("5_1ucmh")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dg3fv"]
+atlas = ExtResource("5_1ucmh")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_refda"]
+atlas = ExtResource("5_1ucmh")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8dlj3"]
+atlas = ExtResource("5_1ucmh")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2aqbq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h0wp6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dg3fv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_refda")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8dlj3")
+}],
+"loop": true,
+"name": &"default",
+"speed": 2.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_dqjf3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_ato2s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_qxiga")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_v5jcm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_nydgk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_wy0h3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_0cwax")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_twtub")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_ymhni")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_2cuhm")
+}],
+"loop": true,
+"name": &"default",
+"speed": 2.0
+}]
+
+[node name="Root" type="Node2D"]
+script = ExtResource("1_w7dcm")
+
+[node name="MainMenu" type="CanvasLayer" parent="."]
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MainMenu"]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -141.0
+offset_top = 459.0
+offset_right = 142.0
+offset_bottom = 638.0
+grow_horizontal = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="Button" type="Button" parent="MainMenu/VBoxContainer"]
+custom_minimum_size = Vector2(200, 80)
+layout_mode = 2
+text = "Start"
+
+[node name="Music" type="HSlider" parent="MainMenu/VBoxContainer"]
+layout_mode = 2
+
+[node name="SFX" type="HSlider" parent="MainMenu/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MainMenu"]
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 118.0
+offset_bottom = 405.0
+grow_horizontal = 2
+size_flags_horizontal = 3
+text = "Nu Ma Village"
+label_settings = SubResource("LabelSettings_2owj8")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="MainMenu"]
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = -4.0
+offset_top = 224.0
+offset_right = -4.0
+offset_bottom = 511.0
+grow_horizontal = 2
+size_flags_horizontal = 3
+text = "By YofiAsi"
+label_settings = SubResource("LabelSettings_noscj")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="MainMenu"]
+offset_left = 753.0
+offset_top = 599.0
+offset_right = 799.0
+offset_bottom = 622.0
+text = "SFX
+"
+
+[node name="Label4" type="Label" parent="MainMenu"]
+offset_left = 753.0
+offset_top = 567.0
+offset_right = 799.0
+offset_bottom = 590.0
+text = "Music"
+
+[node name="Background" parent="MainMenu" instance=ExtResource("1_g0fdm")]
+unique_name_in_owner = true
+script = ExtResource("2_aff32")
+curve = ExtResource("3_c7qb6")
+
+[node name="CPUParticles2D" parent="MainMenu/Background" index="1"]
+position = Vector2(1082, 2876)
+amount = 50
+emission_rect_extents = Vector2(960, 540)
+scale_amount_min = 0.1
+scale_amount_max = 0.2
+color = Color(1, 0.55599, 0.996909, 1)
+
+[node name="CPUParticles2D2" type="CPUParticles2D" parent="MainMenu/Background"]
+position = Vector2(956, 523)
+amount = 30
+lifetime = 10.0
+texture = ExtResource("4_174o1")
+emission_shape = 3
+emission_rect_extents = Vector2(960, 540)
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 5.0
+initial_velocity_max = 10.0
+angular_velocity_min = 10.0
+angular_velocity_max = 100.0
+scale_amount_min = 0.1
+scale_amount_max = 0.2
+scale_amount_curve = SubResource("Curve_0rwlc")
+color = Color(1, 1, 0.392157, 1)
+
+[node name="AnimatedSprite2D3" type="AnimatedSprite2D" parent="."]
+position = Vector2(253, 597)
+scale = Vector2(31.7109, 32.1194)
+sprite_frames = SubResource("SpriteFrames_e53s3")
+autoplay = "default"
+frame_progress = 0.609285
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(658, 602)
+scale = Vector2(31.7109, 32.1194)
+sprite_frames = SubResource("SpriteFrames_2aqbq")
+autoplay = "default"
+frame_progress = 0.229751
+
+[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="."]
+position = Vector2(1581, 661)
+scale = Vector2(30.5417, 30.9351)
+sprite_frames = SubResource("SpriteFrames_dqjf3")
+autoplay = "default"
+frame_progress = 0.597215
+flip_h = true
+
+[connection signal="pressed" from="MainMenu/VBoxContainer/Button" to="." method="_on_button_pressed"]
+[connection signal="value_changed" from="MainMenu/VBoxContainer/Music" to="." method="_on_music_value_changed"]
+[connection signal="value_changed" from="MainMenu/VBoxContainer/SFX" to="." method="_on_sfx_value_changed"]
+
+[editable path="MainMenu/Background"]

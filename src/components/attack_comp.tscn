@@ -1,0 +1,22 @@
+[gd_scene load_steps=2 format=3 uid="uid://bejvfxqenb3l4"]
+
+[ext_resource type="Script" path="res://src/components/attack_comp.gd" id="1_l68kw"]
+
+[node name="AttackComp" type="Area2D" groups=["attack"]]
+script = ExtResource("1_l68kw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+disabled = true
+
+[node name="AttackSpeedTimer" type="Timer" parent="."]
+one_shot = true
+
+[node name="CollisionDisable" type="Timer" parent="."]
+wait_time = 0.5
+one_shot = true
+
+[node name="CollisionEnable" type="Timer" parent="."]
+one_shot = true
+
+[connection signal="timeout" from="CollisionDisable" to="." method="_on_collision_disable_timeout"]
+[connection signal="timeout" from="CollisionEnable" to="." method="_on_collision_enable_timeout"]

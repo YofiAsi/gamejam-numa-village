@@ -1,0 +1,89 @@
+[gd_scene format=3 uid="uid://cfmv71vwco436"]
+
+[ext_resource type="Script" uid="uid://b6vmkmfcwb51o" path="res://src/main/game_root.gd" id="1_eanpi"]
+[ext_resource type="PackedScene" uid="uid://cfolmncuhtcgx" path="res://src/main/MainGame.tscn" id="1_mypki"]
+[ext_resource type="Script" uid="uid://uae3f076n4f2" path="res://src/main/pause_menu.gd" id="3_w3ovn"]
+
+[node name="GameRoot" type="Node2D" unique_id=212135683]
+process_mode = 3
+script = ExtResource("1_eanpi")
+
+[node name="MainGame" parent="." unique_id=1823392676 instance=ExtResource("1_mypki")]
+process_mode = 1
+
+[node name="PauseMenu" type="CanvasLayer" parent="." unique_id=1471402931]
+process_mode = 3
+layer = 6
+script = ExtResource("3_w3ovn")
+
+[node name="ColorRect" type="ColorRect" parent="PauseMenu" unique_id=1328214046]
+offset_right = 1920.0
+offset_bottom = 1080.0
+color = Color(0.0687983, 0.0687983, 0.0687983, 0.486275)
+
+[node name="Control" type="Control" parent="PauseMenu" unique_id=137467116]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -960.0
+offset_top = -540.0
+offset_right = 960.0
+offset_bottom = 540.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PauseMenu/Control" unique_id=845988203]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -258.64
+offset_top = -43.0
+offset_right = 258.64
+offset_bottom = 43.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 15
+
+[node name="Label" type="Label" parent="PauseMenu/Control/VBoxContainer" unique_id=1601339124]
+layout_mode = 2
+text = "Music"
+
+[node name="Music" type="HSlider" parent="PauseMenu/Control/VBoxContainer" unique_id=2051498656]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+
+[node name="Label2" type="Label" parent="PauseMenu/Control/VBoxContainer" unique_id=754397364]
+layout_mode = 2
+text = "SFX"
+
+[node name="SFX" type="HSlider" parent="PauseMenu/Control/VBoxContainer" unique_id=99625878]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+
+[node name="Resume" type="Button" parent="PauseMenu/Control/VBoxContainer" unique_id=1070448569]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+text = "Resume"
+
+[node name="Restart" type="Button" parent="PauseMenu/Control/VBoxContainer" unique_id=518855139]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+text = "Restart
+"
+
+[node name="Credits" type="Button" parent="PauseMenu/Control/VBoxContainer" unique_id=1642412039]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+text = "Credits"
+
+[connection signal="value_changed" from="PauseMenu/Control/VBoxContainer/Music" to="PauseMenu" method="_on_music_value_changed"]
+[connection signal="value_changed" from="PauseMenu/Control/VBoxContainer/SFX" to="PauseMenu" method="_on_sfx_value_changed"]
+[connection signal="pressed" from="PauseMenu/Control/VBoxContainer/Resume" to="." method="_on_resume_pressed"]
+[connection signal="pressed" from="PauseMenu/Control/VBoxContainer/Restart" to="." method="_on_restart_pressed"]
+[connection signal="pressed" from="PauseMenu/Control/VBoxContainer/Credits" to="." method="_on_credits_pressed"]

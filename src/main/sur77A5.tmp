@@ -1,0 +1,41 @@
+[gd_scene load_steps=13 format=3 uid="uid://cc4uil4t61iau"]
+
+[ext_resource type="Script" path="res://src/main/surface_manager.gd" id="1_p1avy"]
+[ext_resource type="PackedScene" uid="uid://q2vgo1e73qq0" path="res://src/hex/wood_hex.tscn" id="2_l3pxf"]
+[ext_resource type="Script" path="res://src/surfaces/tile_map_layer.gd" id="3_wbd5l"]
+[ext_resource type="PackedScene" uid="uid://cbf223l0o6idn" path="res://src/hex/grass_hex.tscn" id="3_xyexb"]
+[ext_resource type="PackedScene" uid="uid://dsjj42ukwhi4a" path="res://src/hex/dirt_hex.tscn" id="4_of06w"]
+[ext_resource type="PackedScene" uid="uid://b4g3qubny31wc" path="res://src/hex/cave_hex.tscn" id="5_wnaj3"]
+[ext_resource type="PackedScene" uid="uid://ddae08qscg7cx" path="res://src/hex/food_hex.tscn" id="6_f1y61"]
+[ext_resource type="PackedScene" uid="uid://cyutngwjf3qs5" path="res://src/hex/gem_hex.tscn" id="7_8o8kt"]
+[ext_resource type="Script" path="res://src/main/villager_manager.gd" id="9_1xx37"]
+[ext_resource type="Script" path="res://src/main/enemies_manager.gd" id="10_fjwcp"]
+
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_5f1xs"]
+scenes/1/scene = ExtResource("2_l3pxf")
+scenes/3/scene = ExtResource("3_xyexb")
+scenes/4/scene = ExtResource("4_of06w")
+scenes/5/scene = ExtResource("5_wnaj3")
+scenes/6/scene = ExtResource("6_f1y61")
+scenes/7/scene = ExtResource("7_8o8kt")
+
+[sub_resource type="TileSet" id="TileSet_c53bq"]
+tile_shape = 3
+tile_layout = 2
+tile_offset_axis = 1
+tile_size = Vector2i(66, 44)
+sources/1 = SubResource("TileSetScenesCollectionSource_5f1xs")
+
+[node name="SurfaceManager" type="Node2D"]
+script = ExtResource("1_p1avy")
+
+[node name="TileMapLayer" type="TileMapLayer" parent="."]
+y_sort_enabled = true
+tile_set = SubResource("TileSet_c53bq")
+script = ExtResource("3_wbd5l")
+
+[node name="VillagerManager" type="Node" parent="."]
+script = ExtResource("9_1xx37")
+
+[node name="EnemiesManager" type="Node" parent="."]
+script = ExtResource("10_fjwcp")

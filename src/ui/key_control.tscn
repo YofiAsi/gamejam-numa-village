@@ -1,0 +1,105 @@
+[gd_scene load_steps=12 format=3 uid="uid://ds1odosi7w7kj"]
+
+[ext_resource type="Script" path="res://src/ui/key_control.gd" id="1_dpjku"]
+[ext_resource type="Texture2D" uid="uid://cjc7vffke24fo" path="res://assests/icons/border.png" id="2_qpjw3"]
+[ext_resource type="Texture2D" uid="uid://g808sv00kdnp" path="res://assests/icons/wood.png" id="2_udlyy"]
+[ext_resource type="Texture2D" uid="uid://b5h2t6ce71b67" path="res://assests/icons/key2.png" id="3_1aeul"]
+[ext_resource type="Texture2D" uid="uid://c07jh0aymeoq1" path="res://assests/icons/pumpkin.png" id="3_cv3co"]
+[ext_resource type="Texture2D" uid="uid://bgks3jbin0yxd" path="res://assests/icons/key1.png" id="3_q6jid"]
+[ext_resource type="Texture2D" uid="uid://b3drviy8k8pv6" path="res://assests/icons/key3.png" id="4_bcfkn"]
+[ext_resource type="Texture2D" uid="uid://byk3v2c44jtrs" path="res://assests/icons/gem.png" id="4_ir6gn"]
+[ext_resource type="PackedScene" uid="uid://bet1j3jghaymp" path="res://src/ui/single_item_price.tscn" id="8_qfbxo"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_gbav5"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_tlifq"]
+
+[node name="KeyControl" type="Control"]
+custom_minimum_size = Vector2(180, 190)
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_dpjku")
+wood_icon = ExtResource("2_udlyy")
+food_icon = ExtResource("3_cv3co")
+gem_icon = ExtResource("4_ir6gn")
+key_icon = [ExtResource("3_q6jid"), ExtResource("3_1aeul"), ExtResource("4_bcfkn")]
+key_price = [{
+"food_hex": 0,
+"gem_hex": 0,
+"wood_hex": 1
+}, {
+"food_hex": 100,
+"gem_hex": 0,
+"wood_hex": 200
+}, {
+"food_hex": 1000,
+"gem_hex": 400,
+"wood_hex": 1000
+}]
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -171.0
+offset_top = -319.0
+grow_horizontal = 0
+grow_vertical = 0
+alignment = 2
+
+[node name="GemPrice" parent="VBoxContainer" instance=ExtResource("8_qfbxo")]
+layout_mode = 2
+
+[node name="FoodPrice" parent="VBoxContainer" instance=ExtResource("8_qfbxo")]
+layout_mode = 2
+
+[node name="WoodPrice" parent="VBoxContainer" instance=ExtResource("8_qfbxo")]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="VBoxContainer"]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_gbav5")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_tlifq")
+
+[node name="Sprite2D" type="Sprite2D" parent="VBoxContainer/Button"]
+position = Vector2(64, 64)
+scale = Vector2(2, 2)
+texture = ExtResource("2_qpjw3")
+hframes = 5
+vframes = 4
+frame = 1
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Button"]
+layout_mode = 0
+offset_left = 30.0
+offset_top = 30.0
+offset_right = 98.0
+offset_bottom = 102.0
+texture = ExtResource("3_q6jid")
+stretch_mode = 5
+
+[node name="DisabledTexture" type="ColorRect" parent="VBoxContainer/Button"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.109
+anchor_top = 0.109
+anchor_right = 0.891
+anchor_bottom = 0.891
+offset_left = 0.0480003
+offset_top = 1.048
+offset_right = -0.0480042
+offset_bottom = -0.0480042
+color = Color(0, 0, 0, 0.54902)
+
+[node name="CharName" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+text = "Unlock Next Surface"
+horizontal_alignment = 1
+
+[connection signal="pressed" from="VBoxContainer/Button" to="." method="_on_button_pressed"]

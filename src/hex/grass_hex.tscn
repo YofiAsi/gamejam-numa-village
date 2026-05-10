@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://cbf223l0o6idn"]
+
+[ext_resource type="Script" path="res://src/hex/blank_hex.gd" id="1_vllhi"]
+[ext_resource type="Texture2D" uid="uid://iky8d1g6e2j8" path="res://assests/Hex Tiles/Grass.png" id="2_2e1lc"]
+[ext_resource type="Texture2D" uid="uid://d33aqmcq4hywd" path="res://assests/Hex Tiles/Grass_Plants2.png" id="3_f08mg"]
+
+[node name="GrassHex" type="Node2D"]
+y_sort_enabled = true
+script = ExtResource("1_vllhi")
+sprite_collection = [ExtResource("2_2e1lc"), ExtResource("3_f08mg")]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(0, -22)
+scale = Vector2(2, 2)
+texture = ExtResource("2_2e1lc")
+offset = Vector2(0, 7)

@@ -1,0 +1,228 @@
+[gd_scene load_steps=20 format=3 uid="uid://mcwp330e1feo"]
+
+[ext_resource type="Script" path="res://src/ui/ui.gd" id="1_kpk3v"]
+[ext_resource type="PackedScene" uid="uid://cx6srdcyiaybv" path="res://src/ui/drop_card.tscn" id="2_f8mms"]
+[ext_resource type="PackedScene" uid="uid://fuoeay40j43l" path="res://src/villager/lumberjack.tscn" id="3_qma3o"]
+[ext_resource type="Texture2D" uid="uid://cvsfovew86vfu" path="res://assests/Original/Outline/MiniLumberjackIcon.png" id="4_cx7d8"]
+[ext_resource type="Texture2D" uid="uid://jsrptyd75v8i" path="res://assests/Original/Outline/MiniGathererIcon.png" id="5_b7ok0"]
+[ext_resource type="Texture2D" uid="uid://g808sv00kdnp" path="res://assests/icons/wood.png" id="5_pr6gi"]
+[ext_resource type="PackedScene" uid="uid://wwcrqjm18drj" path="res://src/villager/collector.tscn" id="5_v55u1"]
+[ext_resource type="Texture2D" uid="uid://caj5rvqb5wum1" path="res://assests/Original/Outline/MiniMinerIcon.png" id="6_7sjwp"]
+[ext_resource type="PackedScene" uid="uid://cyqn84vm5oopg" path="res://src/villager/fighter.tscn" id="7_kr47n"]
+[ext_resource type="PackedScene" uid="uid://bvabys7qvfou6" path="res://src/villager/miner.tscn" id="7_sfct3"]
+[ext_resource type="Texture2D" uid="uid://c07jh0aymeoq1" path="res://assests/icons/pumpkin.png" id="8_76hvh"]
+[ext_resource type="Texture2D" uid="uid://dei5o4nod24xd" path="res://assests/icons/MiniPeasantIcon.png" id="8_ijwcf"]
+[ext_resource type="PackedScene" uid="uid://r21ti3c7fuxs" path="res://src/villager/archer.tscn" id="11_e0y27"]
+[ext_resource type="PackedScene" uid="uid://ds1odosi7w7kj" path="res://src/ui/key_control.tscn" id="11_i5oll"]
+[ext_resource type="Script" path="res://src/ui/counters.gd" id="12_3q1co"]
+[ext_resource type="Texture2D" uid="uid://g33xrxmd5gsl" path="res://assests/icons/MiniHunterIcon.png" id="12_h132c"]
+[ext_resource type="Texture2D" uid="uid://qrn4ox667vrx" path="res://assests/icons/border_silver.png" id="12_tu5wg"]
+[ext_resource type="Texture2D" uid="uid://byk3v2c44jtrs" path="res://assests/icons/gem.png" id="15_bxgr1"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_dse48"]
+font_size = 22
+
+[node name="Ui" type="Control"]
+layout_direction = 2
+layout_mode = 3
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -1080.0
+offset_right = 1920.0
+grow_vertical = 0
+script = ExtResource("1_kpk3v")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.979
+anchor_bottom = 0.979
+offset_left = 17.0
+offset_top = -172.32
+offset_right = 673.0
+offset_bottom = 17.6801
+
+[node name="Lumberjack" parent="HBoxContainer" instance=ExtResource("2_f8mms")]
+layout_mode = 2
+size_flags_vertical = 8
+charScene = ExtResource("3_qma3o")
+char_icon = ExtResource("4_cx7d8")
+char_name = "Lumberjack"
+wood_amount = 20
+
+[node name="Gatherer" parent="HBoxContainer" instance=ExtResource("2_f8mms")]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 8
+charScene = ExtResource("5_v55u1")
+char_icon = ExtResource("5_b7ok0")
+char_name = "Gatherer"
+wood_amount = 30
+needed_lvl = 1
+
+[node name="Guard" parent="HBoxContainer" instance=ExtResource("2_f8mms")]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 8
+charScene = ExtResource("7_kr47n")
+char_icon = ExtResource("8_ijwcf")
+char_name = "Guard"
+wood_amount = 25
+food_amount = 30
+needed_lvl = 1
+
+[node name="Miner" parent="HBoxContainer" instance=ExtResource("2_f8mms")]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 8
+charScene = ExtResource("7_sfct3")
+char_icon = ExtResource("6_7sjwp")
+char_name = "Miner"
+wood_amount = 50
+food_amount = 35
+needed_lvl = 2
+
+[node name="Archer" parent="HBoxContainer" instance=ExtResource("2_f8mms")]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 8
+charScene = ExtResource("11_e0y27")
+char_icon = ExtResource("12_h132c")
+char_name = "Archer"
+wood_amount = 40
+food_amount = 40
+gem_amount = 40
+needed_lvl = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -201.0
+offset_top = -293.0
+offset_right = -21.0
+offset_bottom = -19.0
+grow_horizontal = 0
+grow_vertical = 0
+alignment = 2
+
+[node name="KeyControl" parent="HBoxContainer2" instance=ExtResource("11_i5oll")]
+layout_mode = 2
+key_price = [{
+"food_hex": 0,
+"gem_hex": 0,
+"wood_hex": 25
+}, {
+"food_hex": 300,
+"gem_hex": 0,
+"wood_hex": 500
+}, {
+"food_hex": 2000,
+"gem_hex": 1000,
+"wood_hex": 2000
+}]
+
+[node name="Counters" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 411.0
+offset_bottom = 150.0
+script = ExtResource("12_3q1co")
+
+[node name="WoodCounter" type="Control" parent="Counters"]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="Counters/WoodCounter"]
+position = Vector2(64, 64)
+scale = Vector2(2, 2)
+texture = ExtResource("12_tu5wg")
+hframes = 5
+vframes = 4
+frame = 16
+
+[node name="TextureRect" type="TextureRect" parent="Counters/WoodCounter"]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 19.0
+offset_right = 97.0
+offset_bottom = 84.0
+texture = ExtResource("5_pr6gi")
+
+[node name="Label" type="Label" parent="Counters/WoodCounter"]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 88.0
+offset_right = 108.0
+offset_bottom = 119.0
+text = "1000"
+label_settings = SubResource("LabelSettings_dse48")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="FoodCounter" type="Control" parent="Counters"]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="Counters/FoodCounter"]
+position = Vector2(64, 64)
+scale = Vector2(2, 2)
+texture = ExtResource("12_tu5wg")
+hframes = 5
+vframes = 4
+frame = 16
+
+[node name="TextureRect" type="TextureRect" parent="Counters/FoodCounter"]
+layout_mode = 0
+offset_left = 34.0
+offset_top = 21.0
+offset_right = 95.0
+offset_bottom = 82.0
+texture = ExtResource("8_76hvh")
+
+[node name="Label" type="Label" parent="Counters/FoodCounter"]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 88.0
+offset_right = 108.0
+offset_bottom = 119.0
+text = "1000"
+label_settings = SubResource("LabelSettings_dse48")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="GemCounter" type="Control" parent="Counters"]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="Counters/GemCounter"]
+position = Vector2(64, 64)
+scale = Vector2(2, 2)
+texture = ExtResource("12_tu5wg")
+hframes = 5
+vframes = 4
+frame = 16
+
+[node name="TextureRect" type="TextureRect" parent="Counters/GemCounter"]
+layout_mode = 0
+offset_left = 31.0
+offset_top = 18.0
+offset_right = 98.0
+offset_bottom = 85.0
+texture = ExtResource("15_bxgr1")
+
+[node name="Label" type="Label" parent="Counters/GemCounter"]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 88.0
+offset_right = 108.0
+offset_bottom = 119.0
+text = "1000"
+label_settings = SubResource("LabelSettings_dse48")
+horizontal_alignment = 1
+vertical_alignment = 1

@@ -1,0 +1,312 @@
+[gd_scene load_steps=62 format=3 uid="uid://mqihpyve6f7k"]
+
+[ext_resource type="Script" path="res://src/villager/character.gd" id="1_ykinr"]
+[ext_resource type="Texture2D" uid="uid://bb3e0icnb8gyh" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - attack1.png" id="2_pw4cp"]
+[ext_resource type="Script" path="res://src/villager/animation_manager.gd" id="3_0bg7b"]
+[ext_resource type="Texture2D" uid="uid://cs4eh68sbhcqy" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - attack2.png" id="3_j2h3r"]
+[ext_resource type="PackedScene" uid="uid://dd3rhbmh47nrt" path="res://src/components/health_comp.tscn" id="4_cv4gd"]
+[ext_resource type="Texture2D" uid="uid://dsx3wo03aj685" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - attack3.png" id="4_t3wfr"]
+[ext_resource type="Texture2D" uid="uid://b6isxl2i3yjnn" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - attack4.png" id="5_ja1p1"]
+[ext_resource type="PackedScene" uid="uid://bejvfxqenb3l4" path="res://src/components/attack_comp.tscn" id="5_yhfv7"]
+[ext_resource type="PackedScene" uid="uid://b4efmbhvrm13d" path="res://src/components/move_comp.tscn" id="6_udp0e"]
+[ext_resource type="Texture2D" uid="uid://bc10h4461ngqy" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - attack5.png" id="6_vxdve"]
+[ext_resource type="PackedScene" uid="uid://bh6pqrv7kxmo" path="res://src/components/attack_defend_comp.tscn" id="7_8y583"]
+[ext_resource type="Texture2D" uid="uid://btoaqj1wsc5of" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - attack6.png" id="7_ol1uo"]
+[ext_resource type="Texture2D" uid="uid://dyp105nbvyjf0" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - attack7.png" id="8_g0ydp"]
+[ext_resource type="Texture2D" uid="uid://b62mcoh2lh1nh" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - attack8.png" id="9_lk5qd"]
+[ext_resource type="Texture2D" uid="uid://53knjgs7bbyw" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - attack9.png" id="10_mpq3b"]
+[ext_resource type="Texture2D" uid="uid://immwjgdgbrni" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - attack10.png" id="11_tjvn2"]
+[ext_resource type="Texture2D" uid="uid://s44ablvn5ere" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - attack11.png" id="12_hauw4"]
+[ext_resource type="Texture2D" uid="uid://dytbudhtn5esh" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - death3.png" id="13_h40us"]
+[ext_resource type="Texture2D" uid="uid://w2i8vx63c8tq" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - death4.png" id="14_7c5br"]
+[ext_resource type="Texture2D" uid="uid://dpgdnx60hs5q8" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - death5.png" id="15_oigma"]
+[ext_resource type="Texture2D" uid="uid://cmirdfwqu4xxx" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - death6.png" id="16_dsxd5"]
+[ext_resource type="Texture2D" uid="uid://ht86kvejjciq" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - death7.png" id="17_p00oh"]
+[ext_resource type="Texture2D" uid="uid://d24gvfl2k5y1k" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - death8.png" id="18_3ug6j"]
+[ext_resource type="Texture2D" uid="uid://ek8522khwuei" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - death9.png" id="19_1jfmp"]
+[ext_resource type="Texture2D" uid="uid://caqk1mnybghkv" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - death10.png" id="20_5iwo7"]
+[ext_resource type="Texture2D" uid="uid://bj4pwjoxd7356" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - death11.png" id="21_gtmem"]
+[ext_resource type="Texture2D" uid="uid://gi1bjogdd87x" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - death12.png" id="22_jjs74"]
+[ext_resource type="Texture2D" uid="uid://dwey1omy485ap" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - death13.png" id="23_7mrcy"]
+[ext_resource type="Texture2D" uid="uid://bqfgv2wse6bbk" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - death14.png" id="24_hreyr"]
+[ext_resource type="Texture2D" uid="uid://c0v61fdp2cj4g" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - death15.png" id="25_x2e13"]
+[ext_resource type="Texture2D" uid="uid://cyij48x3mhqgr" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - death16.png" id="26_qr5an"]
+[ext_resource type="Texture2D" uid="uid://car1gikres34s" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - death17.png" id="27_tkvgf"]
+[ext_resource type="Texture2D" uid="uid://dkl3itti1c6c3" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - death18.png" id="28_tdfpp"]
+[ext_resource type="Texture2D" uid="uid://c337p5jb30hhx" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - death19.png" id="29_b61sf"]
+[ext_resource type="Texture2D" uid="uid://bowjnw4p2gej8" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - death20.png" id="30_tan3b"]
+[ext_resource type="Texture2D" uid="uid://c4ik3rlvjj100" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - hit1.png" id="31_ccqf7"]
+[ext_resource type="Texture2D" uid="uid://2ptssmunlfjk" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - hit3.png" id="32_5g4s0"]
+[ext_resource type="Texture2D" uid="uid://c5ac0a6pa8mwm" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - hit4.png" id="33_w6e01"]
+[ext_resource type="Texture2D" uid="uid://7sg8u78ixmi1" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - hit5.png" id="34_loctq"]
+[ext_resource type="Texture2D" uid="uid://craxrdd8q52pv" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - hit6.png" id="35_thxh6"]
+[ext_resource type="Texture2D" uid="uid://dru7s1juc7tmf" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - Idle1.png" id="36_q3gwu"]
+[ext_resource type="Texture2D" uid="uid://bqwfcnafk20ww" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - Idle2.png" id="37_5wtia"]
+[ext_resource type="Texture2D" uid="uid://dj6yj3dytp2co" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - Idle3.png" id="38_46phh"]
+[ext_resource type="Texture2D" uid="uid://54o6106ravnq" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - Idle4.png" id="39_8xckg"]
+[ext_resource type="Texture2D" uid="uid://ba2w0piryril1" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - Idle5.png" id="40_farjf"]
+[ext_resource type="Texture2D" uid="uid://duht51vull0ub" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - Idle6.png" id="41_vgk32"]
+[ext_resource type="Texture2D" uid="uid://bvwphgxt0omhe" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - walk1.png" id="42_5bbs0"]
+[ext_resource type="Texture2D" uid="uid://hxk0g2kc7kqr" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - walk2.png" id="43_7simx"]
+[ext_resource type="Texture2D" uid="uid://b0yjxhfd4b735" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - walk3.png" id="44_vdwvy"]
+[ext_resource type="Texture2D" uid="uid://dklvte2jjw02f" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - walk4.png" id="45_5dorh"]
+[ext_resource type="Texture2D" uid="uid://bfgkmrgtiejwf" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - walk5.png" id="46_femg7"]
+[ext_resource type="Texture2D" uid="uid://cgppuumviyt7f" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - walk6.png" id="47_a7mpb"]
+[ext_resource type="Texture2D" uid="uid://c8xbicqrdojlq" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - walk7.png" id="48_4sr66"]
+[ext_resource type="Texture2D" uid="uid://vnxutrftt6s8" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - walk8.png" id="49_w3xhy"]
+[ext_resource type="Texture2D" uid="uid://cn5u3donc5gle" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - walk9.png" id="50_vmtt8"]
+[ext_resource type="Texture2D" uid="uid://b2p8msedhqa1e" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - walk10.png" id="51_ik43i"]
+[ext_resource type="Texture2D" uid="uid://dhrpqehm3jb8e" path="res://assests/03 - Ogre/ogre Warrior/pngs/ogreWarrior - walk11.png" id="52_n2bqr"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qcdut"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_pw4cp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_j2h3r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_t3wfr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_ja1p1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_vxdve")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ol1uo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_g0ydp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_lk5qd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_mpq3b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_tjvn2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_hauw4")
+}],
+"loop": false,
+"name": &"attack",
+"speed": 11.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("13_h40us")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_7c5br")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_oigma")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_dsxd5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_p00oh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_3ug6j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_1jfmp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_5iwo7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_gtmem")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_jjs74")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_7mrcy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_hreyr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_x2e13")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_qr5an")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_tkvgf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_tdfpp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_b61sf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_tan3b")
+}],
+"loop": false,
+"name": &"die",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("31_ccqf7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_5g4s0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_w6e01")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_loctq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_thxh6")
+}],
+"loop": false,
+"name": &"hit",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("36_q3gwu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_5wtia")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_46phh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_8xckg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_farjf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_vgk32")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("42_5bbs0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_7simx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_vdwvy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_5dorh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_femg7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_a7mpb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_4sr66")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_w3xhy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_vmtt8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_ik43i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_n2bqr")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 8.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1bjmk"]
+size = Vector2(44, 41)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_a4tbn"]
+radius = 9.0
+height = 32.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c8p54"]
+size = Vector2(18, 3)
+
+[node name="Orge" type="CharacterBody2D" node_paths=PackedStringArray("health_comp")]
+script = ExtResource("1_ykinr")
+health_comp = NodePath("AnimatedSprite2D/HealthComp222")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." node_paths=PackedStringArray("health_comp", "attack_comp")]
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_qcdut")
+animation = &"attack"
+autoplay = "idle"
+frame = 10
+frame_progress = 1.0
+offset = Vector2(0, -9)
+script = ExtResource("3_0bg7b")
+health_comp = NodePath("HealthComp222")
+attack_comp = NodePath("AttackComp")
+
+[node name="AttackComp" parent="AnimatedSprite2D" node_paths=PackedStringArray("sprite") instance=ExtResource("5_yhfv7")]
+scale = Vector2(0.666667, 0.666667)
+collision_layer = 8
+collision_mask = 8
+base_damage = 30.0
+attack_speed = 3.0
+sprite = NodePath("..")
+is_enemy = true
+enable_time = 0.6
+
+[node name="CollisionShape2D" parent="AnimatedSprite2D/AttackComp" index="0"]
+position = Vector2(32, -15)
+shape = SubResource("RectangleShape2D_1bjmk")
+
+[node name="HealthComp222" parent="AnimatedSprite2D" node_paths=PackedStringArray("sprite", "movement_comp") groups=["enemy"] instance=ExtResource("4_cv4gd")]
+scale = Vector2(0.666667, 0.666667)
+MAX_HEALTH = 100.0
+sprite = NodePath("..")
+movement_comp = NodePath("../../MoveComp")
+is_enemy = true
+
+[node name="CollisionShape2D" parent="AnimatedSprite2D/HealthComp222" index="0"]
+position = Vector2(0, -16)
+shape = SubResource("CapsuleShape2D_a4tbn")
+
+[node name="MoveComp" parent="." node_paths=PackedStringArray("sprite") instance=ExtResource("6_udp0e")]
+sprite = NodePath("../AnimatedSprite2D")
+MAX_SPEED = 50.0
+
+[node name="AttackDefentComp" parent="." node_paths=PackedStringArray("sprite", "movement", "attack_comp", "attack_collision_shape", "health_comp") instance=ExtResource("7_8y583")]
+sprite = NodePath("../AnimatedSprite2D")
+movement = NodePath("../MoveComp")
+attack_comp = NodePath("../AnimatedSprite2D/AttackComp")
+is_enemy = true
+attack_collision_shape = NodePath("../AnimatedSprite2D/AttackComp/CollisionShape2D")
+health_comp = NodePath("../AnimatedSprite2D/HealthComp222")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-1, -1.5)
+shape = SubResource("RectangleShape2D_c8p54")
+
+[connection signal="timeout" from="AnimatedSprite2D/AttackComp/AttackSpeedTimer" to="AnimatedSprite2D/AttackComp" method="_on_attack_speed_timer_timeout"]
+
+[editable path="AnimatedSprite2D/AttackComp"]
+[editable path="AnimatedSprite2D/HealthComp222"]

@@ -1,0 +1,29 @@
+[gd_scene load_steps=5 format=3 uid="uid://cyutngwjf3qs5"]
+
+[ext_resource type="Script" path="res://src/hex/wood_hex.gd" id="1_gswrl"]
+[ext_resource type="Texture2D" uid="uid://2bwdmpragu38" path="res://assests/Hex Tiles/Magic_Crystals.png" id="2_7w2oc"]
+[ext_resource type="PackedScene" uid="uid://dstietc7ik21c" path="res://src/components/occupy_comp.tscn" id="3_6w2e2"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_tf12m"]
+radius = 7.0
+
+[node name="GemHex" type="Node2D" groups=["gem_hex"]]
+y_sort_enabled = true
+script = ExtResource("1_gswrl")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(0, -22)
+scale = Vector2(2, 2)
+texture = ExtResource("2_7w2oc")
+offset = Vector2(0, 7)
+
+[node name="OccupyComp" parent="." groups=["gem_hex"] instance=ExtResource("3_6w2e2")]
+
+[node name="Marker2D" parent="OccupyComp" index="0"]
+position = Vector2(-12, 4)
+
+[node name="CollisionShape2D" parent="OccupyComp" index="1"]
+position = Vector2(-12, 4)
+shape = SubResource("CircleShape2D_tf12m")
+
+[editable path="OccupyComp"]

@@ -1,0 +1,124 @@
+[gd_scene load_steps=26 format=3 uid="uid://bucw7a31owmf1"]
+
+[ext_resource type="Script" path="res://src/autoloads/audio_manager.gd" id="1_e66uj"]
+[ext_resource type="AudioStream" uid="uid://bv1eaygb0nbtb" path="res://assests/sound/Characters/GameJam lumber.mp3" id="1_rnvml"]
+[ext_resource type="AudioStream" uid="uid://ts1l3ti8hyka" path="res://assests/sound/Characters/GameJam lumber-2.mp3" id="2_g1own"]
+[ext_resource type="AudioStream" uid="uid://bb1eabj82ma7a" path="res://assests/sound/Characters/GameJam lumber-1.mp3" id="3_law1n"]
+[ext_resource type="AudioStream" uid="uid://ctu6rxs3ks85l" path="res://assests/sound/Characters/GameJam Dasha-1.mp3" id="4_dvh43"]
+[ext_resource type="AudioStream" uid="uid://bubf23isjxlw5" path="res://assests/sound/Characters/GameJam Dasha-2.mp3" id="5_2mefw"]
+[ext_resource type="AudioStream" uid="uid://cb2c0yak38vti" path="res://assests/sound/Characters/GameJam Dasha-3.mp3" id="6_hlaa7"]
+[ext_resource type="AudioStream" uid="uid://bq5w5sla3ns26" path="res://assests/sound/Characters/GameJam Dasha-4.mp3" id="7_evgy6"]
+[ext_resource type="AudioStream" uid="uid://cion4gslgyq7a" path="res://assests/sound/Characters/GameJam Dasha.mp3" id="8_a7n60"]
+[ext_resource type="AudioStream" uid="uid://fav0yc3g6ynm" path="res://assests/sound/Characters/GameJam Eytan-1.mp3" id="9_8ipt6"]
+[ext_resource type="AudioStream" uid="uid://dmyp2ltcjjso6" path="res://assests/sound/Characters/fighter Mic-1.mp3" id="10_pav6t"]
+[ext_resource type="AudioStream" uid="uid://duv442wy2d1sc" path="res://assests/sound/Characters/GameJam Eytan-2.mp3" id="10_q2xql"]
+[ext_resource type="AudioStream" uid="uid://c4bynndsepwq3" path="res://assests/sound/Characters/GameJam Eytan-3.mp3" id="11_dtof0"]
+[ext_resource type="AudioStream" uid="uid://dculjwcho64rr" path="res://assests/sound/Characters/fighter Mic-2.mp3" id="11_yaqsu"]
+[ext_resource type="AudioStream" uid="uid://bg0f417ktkuev" path="res://assests/sound/Characters/GameJam Eytan.mp3" id="12_efstf"]
+[ext_resource type="AudioStream" uid="uid://bp5dc5m4hnn7q" path="res://assests/sound/Characters/fighter Mic-3.mp3" id="12_xq2fd"]
+[ext_resource type="AudioStream" uid="uid://ce5wsfmaapddb" path="res://assests/sound/Characters/GameJam Asaf-1.mp3" id="13_j6qqh"]
+[ext_resource type="AudioStream" uid="uid://d3hr0l08dfwk3" path="res://assests/sound/Characters/fighter Mic.mp3" id="13_ugx2s"]
+[ext_resource type="AudioStream" uid="uid://g7stvvc8igeg" path="res://assests/sound/Characters/GameJam Asaf-2.mp3" id="14_5gctc"]
+[ext_resource type="AudioStream" uid="uid://bvl2o0ivwxfsa" path="res://assests/sound/Characters/GameJam Asaf.mp3" id="15_454os"]
+[ext_resource type="AudioStream" uid="uid://dolequ40ljhkr" path="res://assests/music/cute pack 2.wav" id="17_6xhfj"]
+[ext_resource type="AudioStream" uid="uid://b0lwt41xmjlex" path="res://assests/sound/scroll.wav" id="17_fhasw"]
+[ext_resource type="AudioStream" uid="uid://bpo4px65b12x0" path="res://assests/sound/new_unlock.mp3" id="18_fnok7"]
+[ext_resource type="AudioStream" uid="uid://bx2fu37nsoxi8" path="res://assests/sound/char_select.wav" id="23_43ise"]
+[ext_resource type="AudioStream" uid="uid://dwwnnp0vmv5th" path="res://assests/sound/pause.wav" id="24_6jrcu"]
+
+[node name="AudioManager" type="Node"]
+process_mode = 3
+script = ExtResource("1_e66uj")
+
+[node name="LumberJack" type="Node" parent="."]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="LumberJack"]
+stream = ExtResource("3_law1n")
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="LumberJack"]
+stream = ExtResource("2_g1own")
+
+[node name="AudioStreamPlayer3" type="AudioStreamPlayer" parent="LumberJack"]
+stream = ExtResource("1_rnvml")
+
+[node name="Gatherer" type="Node" parent="."]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="Gatherer"]
+stream = ExtResource("4_dvh43")
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="Gatherer"]
+stream = ExtResource("5_2mefw")
+
+[node name="AudioStreamPlayer3" type="AudioStreamPlayer" parent="Gatherer"]
+stream = ExtResource("6_hlaa7")
+
+[node name="AudioStreamPlayer4" type="AudioStreamPlayer" parent="Gatherer"]
+stream = ExtResource("7_evgy6")
+
+[node name="AudioStreamPlayer5" type="AudioStreamPlayer" parent="Gatherer"]
+stream = ExtResource("8_a7n60")
+
+[node name="Fighter" type="Node" parent="."]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="Fighter"]
+stream = ExtResource("10_pav6t")
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="Fighter"]
+stream = ExtResource("11_yaqsu")
+
+[node name="AudioStreamPlayer3" type="AudioStreamPlayer" parent="Fighter"]
+stream = ExtResource("12_xq2fd")
+
+[node name="AudioStreamPlayer4" type="AudioStreamPlayer" parent="Fighter"]
+stream = ExtResource("13_ugx2s")
+
+[node name="Miner" type="Node" parent="."]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="Miner"]
+stream = ExtResource("9_8ipt6")
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="Miner"]
+stream = ExtResource("10_q2xql")
+
+[node name="AudioStreamPlayer3" type="AudioStreamPlayer" parent="Miner"]
+stream = ExtResource("11_dtof0")
+
+[node name="AudioStreamPlayer4" type="AudioStreamPlayer" parent="Miner"]
+stream = ExtResource("12_efstf")
+
+[node name="Archer" type="Node" parent="."]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="Archer"]
+stream = ExtResource("13_j6qqh")
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="Archer"]
+stream = ExtResource("14_5gctc")
+
+[node name="AudioStreamPlayer4" type="AudioStreamPlayer" parent="Archer"]
+stream = ExtResource("15_454os")
+
+[node name="SFX" type="Node" parent="."]
+
+[node name="Scroll" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("17_fhasw")
+volume_db = -9.267
+bus = &"SFX"
+
+[node name="Unlock" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("18_fnok7")
+bus = &"SFX"
+
+[node name="CharSelect" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("23_43ise")
+bus = &"SFX"
+
+[node name="Pause" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("24_6jrcu")
+bus = &"SFX"
+
+[node name="Music" type="Node" parent="."]
+
+[node name="MainSong" type="AudioStreamPlayer" parent="Music"]
+stream = ExtResource("17_6xhfj")
+autoplay = true
+bus = &"music"

@@ -1,0 +1,2 @@
+extends CharManager
+class_name VillagerManager

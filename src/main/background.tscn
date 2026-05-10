@@ -1,0 +1,48 @@
+[gd_scene load_steps=6 format=3 uid="uid://c7v0i2ndwgjid"]
+
+[ext_resource type="Shader" path="res://src/shaders/background.gdshader" id="1_6w34b"]
+[ext_resource type="Texture2D" uid="uid://c8yw864vg8pm8" path="res://src/shaders/particleflare_small.svg" id="2_1b8sd"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_t5r0o"]
+shader = ExtResource("1_6w34b")
+shader_parameter/color0 = Color(1, 0.266667, 1, 1)
+shader_parameter/color1 = Color(0.258824, 0.8, 0.113725, 1)
+shader_parameter/camera_position = Vector2(0, 0)
+shader_parameter/camera_scale = 1.0
+shader_parameter/noise_frequency = 0.004
+shader_parameter/noise_offset = Vector2(0, 0)
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_pto8t"]
+
+[sub_resource type="Curve" id="Curve_qmotl"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.170022, 0.797388), 1.63185, 1.63185, 0, 0, Vector2(0.501119, 1), 0.0, 0.0, 0, 0, Vector2(0.854586, 0.830244), -1.04904, -1.04904, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 5
+
+[node name="Background" type="Node2D"]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+layer = -1
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer"]
+z_index = -100
+material = SubResource("ShaderMaterial_t5r0o")
+offset_right = 1920.0
+offset_bottom = 1080.0
+texture = SubResource("PlaceholderTexture2D_pto8t")
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="."]
+position = Vector2(938, 554)
+amount = 100
+lifetime = 10.0
+texture = ExtResource("2_1b8sd")
+emission_shape = 3
+emission_rect_extents = Vector2(1920, 1080)
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 5.0
+initial_velocity_max = 10.0
+angular_velocity_min = 10.0
+angular_velocity_max = 100.0
+scale_amount_min = 0.2
+scale_amount_max = 0.5
+scale_amount_curve = SubResource("Curve_qmotl")

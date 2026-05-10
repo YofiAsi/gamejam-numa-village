@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://bgb1pwr01mdl5"]
+
+[ext_resource type="Script" path="res://src/components/dragable.gd" id="1_nusxd"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rct38"]
+size = Vector2(28, 44)
+
+[node name="Dragable" type="Area2D"]
+script = ExtResource("1_nusxd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -14)
+shape = SubResource("RectangleShape2D_rct38")
+
+[connection signal="input_event" from="." to="." method="_on_input_event"]

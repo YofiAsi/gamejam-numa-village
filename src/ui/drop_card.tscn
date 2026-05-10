@@ -1,0 +1,99 @@
+[gd_scene load_steps=9 format=3 uid="uid://cx6srdcyiaybv"]
+
+[ext_resource type="Script" path="res://src/ui/drop_card.gd" id="1_7it3f"]
+[ext_resource type="Texture2D" uid="uid://cvsfovew86vfu" path="res://assests/Original/Outline/MiniLumberjackIcon.png" id="1_8i5ru"]
+[ext_resource type="Texture2D" uid="uid://cjc7vffke24fo" path="res://assests/icons/border.png" id="2_bf5yu"]
+[ext_resource type="Texture2D" uid="uid://g808sv00kdnp" path="res://assests/icons/wood.png" id="2_xdd15"]
+[ext_resource type="Texture2D" uid="uid://c07jh0aymeoq1" path="res://assests/icons/pumpkin.png" id="3_jldr5"]
+[ext_resource type="Script" path="res://src/ui/texture_button.gd" id="3_o5cvb"]
+[ext_resource type="Texture2D" uid="uid://byk3v2c44jtrs" path="res://assests/icons/gem.png" id="4_hsrsx"]
+[ext_resource type="Texture2D" uid="uid://dm8luv2xvsxlk" path="res://assests/icons/lock.png" id="5_q224c"]
+
+[node name="DropCard" type="Control"]
+custom_minimum_size = Vector2(128, 190)
+layout_mode = 3
+anchor_top = 0.679
+anchor_right = 0.067
+anchor_bottom = 1.0
+offset_top = -0.320007
+offset_right = -0.639999
+grow_vertical = 0
+mouse_filter = 1
+script = ExtResource("1_7it3f")
+wood_icon = ExtResource("2_xdd15")
+food_icon = ExtResource("3_jldr5")
+gem_icon = ExtResource("4_hsrsx")
+metadata/_edit_use_anchors_ = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.958
+anchor_bottom = 0.958
+offset_top = -351.426
+offset_right = 128.0
+offset_bottom = -0.426025
+alignment = 2
+
+[node name="Control" type="Control" parent="VBoxContainer"]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="Sprite2D" type="Sprite2D" parent="VBoxContainer/Control"]
+position = Vector2(64, 64)
+scale = Vector2(2, 2)
+texture = ExtResource("2_bf5yu")
+hframes = 5
+vframes = 4
+frame = 1
+
+[node name="TextureButton" type="TextureButton" parent="VBoxContainer/Control"]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 1.264
+anchor_bottom = 1.264
+offset_left = 24.0
+offset_top = -136.792
+offset_right = 64.0
+offset_bottom = -96.792
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(2, 2)
+texture_normal = ExtResource("1_8i5ru")
+stretch_mode = 5
+script = ExtResource("3_o5cvb")
+metadata/_edit_use_anchors_ = true
+
+[node name="DisabledTexture" type="ColorRect" parent="VBoxContainer/Control"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.109
+anchor_top = 0.109
+anchor_right = 0.891
+anchor_bottom = 0.891
+offset_left = 0.0479994
+offset_top = 1.048
+offset_right = -0.0480042
+offset_bottom = -0.0480042
+color = Color(0, 0, 0, 0.54902)
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Control/DisabledTexture"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.26
+anchor_top = 0.25
+anchor_right = 0.74
+anchor_bottom = 0.75
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5_q224c")
+stretch_mode = 5
+
+[node name="CharName" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+text = "Lumberjack"
+horizontal_alignment = 1
+
+[connection signal="villager_dropped" from="VBoxContainer/Control/TextureButton" to="." method="_on_texture_button_villager_dropped"]

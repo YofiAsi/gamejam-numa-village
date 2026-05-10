@@ -1,0 +1,23 @@
+[gd_scene load_steps=2 format=3 uid="uid://bh6pqrv7kxmo"]
+
+[ext_resource type="Script" path="res://src/components/attack_defend_comp.gd" id="1_e3ti5"]
+
+[node name="AttackDefendComp" type="Area2D"]
+collision_layer = 8
+collision_mask = 8
+script = ExtResource("1_e3ti5")
+is_enemy = null
+
+[node name="SearchTimer" type="Timer" parent="."]
+wait_time = 0.5
+one_shot = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+
+[node name="Detect" type="Area2D" parent="."]
+collision_layer = 8
+collision_mask = 8
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Detect"]
+
+[connection signal="timeout" from="SearchTimer" to="." method="search_target"]
