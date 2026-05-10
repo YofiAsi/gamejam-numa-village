@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cb2c0yak38vti"
+path="res://.godot/imported/GameJam Dasha-3.mp3-406cb36162f3ae33796ab9737956a1dc.mp3str"
+
+[deps]
+
+source_file="res://assests/sound/Characters/GameJam Dasha-3.mp3"
+dest_files=["res://.godot/imported/GameJam Dasha-3.mp3-406cb36162f3ae33796ab9737956a1dc.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

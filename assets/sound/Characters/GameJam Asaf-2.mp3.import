@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://g7stvvc8igeg"
+path="res://.godot/imported/GameJam Asaf-2.mp3-463c109b156237760f65e7bcce5a7b2f.mp3str"
+
+[deps]
+
+source_file="res://assests/sound/Characters/GameJam Asaf-2.mp3"
+dest_files=["res://.godot/imported/GameJam Asaf-2.mp3-463c109b156237760f65e7bcce5a7b2f.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

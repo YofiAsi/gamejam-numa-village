@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bp5dc5m4hnn7q"
+path="res://.godot/imported/fighter Mic-3.mp3-a4c08f3e3b471bea7e09df02b2490b84.mp3str"
+
+[deps]
+
+source_file="res://assests/sound/Characters/fighter Mic-3.mp3"
+dest_files=["res://.godot/imported/fighter Mic-3.mp3-a4c08f3e3b471bea7e09df02b2490b84.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://fav0yc3g6ynm"
+path="res://.godot/imported/GameJam Eytan-1.mp3-f8f4677145d62c136661174f230baddf.mp3str"
+
+[deps]
+
+source_file="res://assests/sound/Characters/GameJam Eytan-1.mp3"
+dest_files=["res://.godot/imported/GameJam Eytan-1.mp3-f8f4677145d62c136661174f230baddf.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
